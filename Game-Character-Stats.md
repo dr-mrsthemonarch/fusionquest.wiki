@@ -4,7 +4,12 @@ To keep track of game design and what things represent what, this is some random
 
 <img width="344" height="245" alt="image" src="https://github.com/user-attachments/assets/ba5362d1-af8d-42f7-a513-84ec0030d762" />
 
+**Runway** Runway in the context of startups refers to the amount of time a company can operate before it runs out of cash, typically measured in months.
+* Tradition meaning: This is effectively your HP, if you run out during a corperate take over, you die.
 
+**Hype Energy/Factor** The Hype Factor is a [metric](https://hardgamma.com/venture-capital-metrics/) used to measure the level of excitement, buzz, and anticipation surrounding a startup in its pre-launch or early stages.
+
+* Tradition meaning: This is your effective MP.
 
 **Hustle:** This is your Strength or Attack. It's the raw, brute-force effort you put into tasks, from coding marathons to aggressive sales pitches.
 
