@@ -1,0 +1,24 @@
+# Core Stat Translation & Explanation
+
+
+**Hustle:** This is your Strength or Attack. It's the raw, brute-force effort you put into tasks, from coding marathons to aggressive sales pitches.
+
+Traditional Role: Governs physical attack damage, intimidation, and carrying capacity (how many tasks you can juggle).
+
+**Agile-ity:** This is your Dexterity or Agility. It's the ability to pivot quickly, dodge blame, reframe failures as "learning experiences," and handle delicate tasks like manipulating a cap table.
+
+Traditional Role: Increases evasion, accuracy with "spin" attacks, and initiative (who gets to pitch their idea first).
+
+**Synergy:** This is your Charisma. It's the power of buzzwords, the ability to form "strategic partnerships" (alliances), and to convince investors (NPCs) to part with their money.
+
+* Traditional Role: Drives persuasion, deception ("we're pre-revenue, not broke!"), and the effectiveness of your "Hype" abilities.
+
+**NDAs:** This is your Defense or Armor Class. It represents both literal NDAs and the general culture of secrecy. A high NDA stat means you're protected from critical information leaks and damaging revelations.
+
+* Traditional Role: Reduces damage taken from enemy attacks, especially "Lawsuit" or "Data Breach" type attacks.
+
+**Luck:** This is classic Luck. It's the chance of a serendipitous meeting with a venture capitalist, a competitor unexpectedly imploding, or your product going viral for a reason nobody understands.
+
+* Traditional Role: Influences critical hit rates, loot quality (e.g., finding a forgotten grant application), and random encounter tables.
+
+**Bus Factor:** This is a Vitality/Life Support stat. It's not a pool you spend, but a threshold. The combination of Technical Debt and a low Bus Factor is what kills you.
