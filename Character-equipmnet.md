@@ -1,11 +1,12 @@
-The Core Concept: Equipment Slots & Modifier Types
+# The Core Concept: Equipment Slots & Modifier Types
+
 Equipment Slots:
 
 Weapon: The primary tool for generating value (or hype). (e.g., Laptop, Pitch Deck)
 
 Armor: Your daily wear that provides defense. (e.g., Hoodie, Headphones)
 
-Accessory 1 & 2: Miscellaneous productivity tools and trophies. (e.g., Energy Drinks, Poster, Paperweight)
+Accessory: Miscellaneous productivity tools and trophies. (e.g., Energy Drinks, Poster, Paperweight)
 
 Modifier Types (Determined by Adjective):
 
