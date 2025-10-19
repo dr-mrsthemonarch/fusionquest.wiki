@@ -2,6 +2,10 @@
 
 To keep track of game design and what things represent what, this is some random crap below
 
+<img width="344" height="245" alt="image" src="https://github.com/user-attachments/assets/ba5362d1-af8d-42f7-a513-84ec0030d762" />
+
+
+
 **Hustle:** This is your Strength or Attack. It's the raw, brute-force effort you put into tasks, from coding marathons to aggressive sales pitches.
 
 * Traditional Role: Governs physical attack damage, intimidation, and carrying capacity (how many tasks you can juggle).
