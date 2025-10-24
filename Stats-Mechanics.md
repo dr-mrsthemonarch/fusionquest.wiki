@@ -1,13 +1,18 @@
-**Technical Debt:** This is a Curse or Poison counter. It constantly increases as you use certain abilities (like "MVP Launch" or "Hackathon") or take shortcuts. You can spend "Runway" (time/money) to reduce it, but it never fully goes away.
+**Technical Debt:** 
 
-**Bus Factor:** This is your Resistance to the Technical Debt poison. A high Bus Factor (like 5+) means your team is resilient. A low Bus Factor (2 or 1) means you are one "bus accident" (key person quitting, getting sick) away from disaster.
+Similar to a curse or poison or some other negative attribute . It constantly increases as you level. It can never be escaped and will cause your company to grow slower.
 
-## The Death Mechanic:
-At the end of every "sprint" (turn in combat, or after a quest), you make a Stability Check.
+**Bus Factor:** 
 
-Formula: 1d20 + (Bus Factor) - (Technical Debt / 10)
+Bus factor, the number of critical employees you have for your critical technology, defined in game as T/X, as in count of critical technology over count of critical employees, the higher of a chance someone being hit by a bus kills your company. Used in game as the probability that a random bus event will kill your character, shutting down your company.
 
-If the result is below a certain threshold (e.g., 10), you trigger a "Critical System Failure."
+
+## Death Mechanics:
+
+A Random bus event: once every in-game day there is a random chance a bus might hit your character, there are excatly 7300 chances for your character to suddenly die.
+
+Your Runway gets to zero.
+
 
 Minor Failure: Lose a chunk of Runway. "A major bug was discovered right before demo day!"
 
