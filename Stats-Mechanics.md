@@ -13,9 +13,3 @@ A Random bus event: once every in-game day there is a random chance a bus might 
 
 Your Runway gets to zero.
 
-
-Minor Failure: Lose a chunk of Runway. "A major bug was discovered right before demo day!"
-
-Major Failure: A key team member leaves (permanently reducing your Bus Factor by 1). "Our lead dev got poached by a competitor offering actual benefits!"
-
-Critical Failure (e.g., natural 1): Instant Game Over. "A fatal security flaw was exposed, all user data was leaked, and the regulators shut you down. Your startup is acquired for parts."
