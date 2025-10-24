@@ -2,9 +2,9 @@
 
 ## Equipment Slots:
 
-**Weapon:** The primary tool for generating value (or hype). (e.g., Laptop, Pitch Deck)
+**Weapon:** The primary tool for generating value killing mobs. (e.g., Laptop, Pitch Deck)
 
-**Armor:** Your daily wear that provides defense. (e.g., Hoodie, Headphones)
+**Dress:** Your daily wear that provides defense. (e.g., Hoodie, Headphones)
 
 **Accessory:** Miscellaneous productivity tools and trophies. (e.g., Energy Drinks, Poster, Paperweight)
 
@@ -32,19 +32,19 @@ To give an example:
 
 _"Vintage Macbook Pro"_
 
-Noun: Macbook Pro A Weapon
+Noun: Macbook Pro -> this is a weapon Increases Hustle.
 
 **Adjective:** Vintage (Falls under "Legacy, Deprecated")
 
-**Effect:** -Technical Debt, -Hypeenergy. It's a reliable, well-built machine that doesn't create new problems, but it's not cool or flashy.
+**Effect:** +Technical Debt, -Agile-ity
 
 _"Emergency Coffee IV Drip"_
 
 **Noun:** Coffee IV Drip (An Accessory - a consumable boost)
 
-**Adjective:** Emergency (Falls under "Burnout, Crunch-Time")
+**Adjective:** Emergency 
 
-**Effect:** ++Hustle, +Technical Debt per turn. Pure, unsustainable grind.
+**Effect:** ++Hustle, +Technical Debt per turn. ++bus factor
 
 _"Noise-Cancelling Headphones"_
 
