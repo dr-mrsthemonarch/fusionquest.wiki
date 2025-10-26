@@ -11,5 +11,5 @@ Bus factor, the number of critical employees you have for your critical technolo
 
 A Random bus event: once every in-game day there is a random chance a bus might hit your character, there are excatly 7300 chances for your character to suddenly die.
 
-Your Runway gets to zero.
+Your Runway gets to zero, you will be required to liquidate all of your inventory, patents and equipment to raise your runway to 1 for your character to continue playing again. Your busfactor resets to 1, mobs remain just as strong as before.
 
